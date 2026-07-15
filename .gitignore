@@ -1,0 +1,10 @@
+#pycache
+__pycache__/
+
+# analysis report generated 
+
+analysis_report.txt/
+
+# sample given 
+
+sample.fasta/
